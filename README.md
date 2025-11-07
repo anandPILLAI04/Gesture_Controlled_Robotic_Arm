@@ -2,6 +2,10 @@
 
 Control your Acebott 4DOF robotic arm using 8 hand gestures detected via your laptop's camera! This project uses MediaPipe for hand tracking, TensorFlow Lite for gesture classification, and ESP32 for wireless servo control.
 
+## Demo Video
+
+[![Watch the demo](https://github.com/anandPILLAI04/Gesture_controlled_robotic_arm/issues/1#issue-3600485281)]
+
 ## 📋 Features
 
 - **8 Hand Gestures** for complete arm control
