@@ -4,7 +4,7 @@ Control your Acebott 4DOF robotic arm using 8 hand gestures detected via your la
 
 ## Demo Video
 
-[![Watch the demo](https://github.com/anandPILLAI04/Gesture_controlled_robotic_arm/issues/1#issue-3600485281)]
+https://github.com/anandPILLAI04/Gesture_controlled_robotic_arm/issues/1#issue-3600485281
 
 ## 📋 Features
 
